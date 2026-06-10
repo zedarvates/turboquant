@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.botte-cache/
+.venv/
+*.egg-info/
+dist/

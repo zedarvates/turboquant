@@ -1,0 +1,6 @@
+[project]
+name = "turboquant"
+version = "0.1.0"
+description = "Autonomous trading agent powered by Hermes"
+requires-python = ">=3.11"
+optional-dependencies = {exchange = ["ccxt>=4.5"], analysis = ["pandas>=3.0"]}

@@ -1,0 +1,33 @@
+[exchange]
+name = "binance"
+paper = true
+api_key = ""
+api_secret = ""
+
+[pairs]
+symbols = ["BTC/USDT", "ETH/USDT", "SOL/USDT"]
+
+[timeframes]
+primary = "1h"
+secondary = "15m"
+
+[strategy]
+rsi_period = 14
+rsi_overbought = 70
+rsi_oversold = 30
+sma_fast = 20
+sma_slow = 50
+macd_fast = 12
+macd_slow = 26
+macd_signal = 9
+max_position_pct = 10
+stop_loss_pct = 5
+max_concurrent = 3
+
+[telegram]
+enabled = false
+bot_token = ""
+chat_id = ""
+
+[logging]
+level = "INFO"
