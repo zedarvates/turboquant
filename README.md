@@ -35,3 +35,8 @@ python3 turboquant-cli.py analyze
 - **Base** : SQLite (WAL mode)
 - **Bridge** : MCP (4 tools: analyze, portfolio, history, cycle)
 - **Audit** : [Mousquetaires](https://github.com/zedarvates/botte-secrete) + profil trading
+
+
+---
+
+[![Donate](https://img.shields.io/badge/☕%20Soutenir-BTC%20%7C%20ETH-orange)](DONATE.md)
